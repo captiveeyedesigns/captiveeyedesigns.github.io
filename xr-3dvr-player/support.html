@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – XR 3DVR Player</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <img src="icon.png" alt=""><a class="brand" href="./">XR 3DVR Player</a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+  <h1>Support</h1>
+
+  <div class="card">
+    <strong>Contact:</strong> <a href="mailto:captiveeyedesigns@gmail.com?subject=SBS%20Cinema%20support">captiveeyedesigns@gmail.com</a><br>
+    Please include your <strong>phone model</strong>, <strong>glasses model</strong>, where the video comes from (SMB, Jellyfin or Plex) and the video's file name or format.
+  </div>
+
+  <p>The app also has a <strong>setup guide</strong> (the sliders icon on the home screen) that checks your glasses and phone settings live, with tips for your phone brand.</p>
+
+  <h2>Glasses</h2>
+  <h3>The glasses stay black</h3>
+  <ul>
+    <li>Your phone must support video output over USB-C (DisplayPort Alt Mode). Many budget phones and Pixel 7 and older don't.</li>
+    <li>On Samsung, DeX may take over the glasses. Turn off DeX's automatic start for external displays.</li>
+    <li>On Motorola, choose "Mirror" instead of Ready For.</li>
+    <li>Try another cable or port adapter, and make sure the glasses show your phone's screen before opening the app.</li>
+  </ul>
+  <h3>I only see one eye, or the picture is squashed</h3>
+  <p>The glasses are in 2D mode. Switch them to 3D (3840×1080). VITURE glasses switch automatically; on other brands use the glasses' own 3D button or menu.</p>
+  <h3>A 2D movie looks doubled or stretched</h3>
+  <p>The glasses are in 3D mode. Switch them back to 2D, or check the video format in the player's format menu.</p>
+
+  <h2>3D and VR</h2>
+  <h3>My 3D movie plays in 2D</h3>
+  <p>Tap the format button in the player and pick the layout (Half SBS, Full SBS or Top/bottom). It's remembered for that video. Adding a tag like
+    <code>3D.HSBS</code> or <code>FSBS</code> to file names lets the app detect it automatically.</p>
+  <h3>A VR video looks doubled</h3>
+  <p>Open the VR panel and adjust <strong>Eye alignment</strong> until the subject merges. Use <strong>Zoom</strong> if the scene feels too close or too far.</p>
+  <h3>Head tracking doesn't work</h3>
+  <p>Head tracking is available on VITURE glasses. When Android asks to let XR 3DVR Player access the glasses, tick "Always" and tap OK. On other glasses,
+    drag on the phone to look around.</p>
+
+  <h2>Playback</h2>
+  <h3>Playback stops when I leave the app</h3>
+  <p>Allow notifications, and set XR 3DVR Player's battery use to "Unrestricted" in Android settings. Some phones (Samsung, Xiaomi, OnePlus) also put apps to sleep;
+    see <a href="https://dontkillmyapp.com">dontkillmyapp.com</a> for your phone.</p>
+  <h3>No sound, or "audio not supported"</h3>
+  <p>Some phones can't decode DTS or TrueHD audio. With Jellyfin or Plex, the app asks the server to convert only the audio. For SMB files, use a version with AAC, AC3 or EAC3 audio.</p>
+  <h3>Jellyfin or Plex won't connect</h3>
+  <p>Use the same address you'd use in a browser on the phone, for example <code>http://192.168.1.10:8096</code> for Jellyfin or <code>192.168.1.10:32400</code> for Plex.
+    Away from home, use your server's https address.</p>
+
+  <h2>VR Unlock</h2>
+  <h3>What does it cost?</h3>
+  <p>VR Unlock is a one-time $0.99 purchase (or the local equivalent). There's no subscription, nothing renews, and there's nothing to cancel. Everything else in the app is free.</p>
+  <h3>I bought VR Unlock but VR is still locked</h3>
+  <p>Open the VR Unlock page (the cube icon next to the title on the home screen) and tap "Already bought it? Restore". Make sure you're signed in to Google Play with the account you bought it with.
+    The purchase works on every device signed in to that account.</p>
+  <h3>2D-to-3D conversion</h3>
+  <p>Play a 2D video, open the format menu in the player and turn on "Convert 2D movies to 3D". Adjust "3D strength" and "Pop-out" to taste. The glasses need to be in 3D mode (on VITURE and XREAL Air the app switches them for you).</p>
+  <h3>Refunds</h3>
+  <p>Refunds are handled by Google Play: <a href="https://support.google.com/googleplay/answer/2479637">request a refund on Google Play</a>. If something isn't working, email us first; we're happy to help.</p>
+</main>
+<footer>
+  © 2026 CaptiveEyeDesigns · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a>
+</footer>
+</body>
+</html>

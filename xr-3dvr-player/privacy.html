@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – XR 3DVR Player</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <img src="icon.png" alt=""><a class="brand" href="./">XR 3DVR Player</a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective November 26, 2026</p>
+
+  <div class="card">
+    <strong>In short:</strong> XR 3DVR Player has no accounts, ads, analytics or tracking, and we run no servers that receive your data.
+    Your server addresses and sign-in details stay on your phone and are sent only to the media servers you choose.
+  </div>
+
+  <h2>Who we are</h2>
+  <p>XR 3DVR Player ("the app") is a video player for XR glasses on Android, published by CaptiveEyeDesigns ("we", "us").
+    Contact: <a href="mailto:captiveeyedesigns@gmail.com">captiveeyedesigns@gmail.com</a>.</p>
+
+  <h2>What the app stores on your phone</h2>
+  <ul>
+    <li><strong>Media server details:</strong> the addresses of your Jellyfin and Plex servers and SMB network shares, your user names,
+      and the access tokens or passwords needed to sign in to them.</li>
+    <li><strong>App settings:</strong> playback positions for files on network shares, the 3D/VR format you picked for a video,
+      subtitle language, and VR settings.</li>
+    <li><strong>A random device ID</strong> created by the app, which Jellyfin and Plex use to tell your devices apart. It is not linked to your identity.</li>
+  </ul>
+  <p>This information is kept in the app's private storage on your phone. We never receive it. It is removed when you sign out,
+    remove a share, clear the app's data, or uninstall the app.</p>
+
+  <h2>What the app sends, and to whom</h2>
+  <ul>
+    <li><strong>Your own media servers</strong> (Jellyfin, Plex Media Server, SMB shares): the app connects only to the servers you add,
+      to sign in, browse your library and stream videos. It also reports playback progress ("now playing" and resume points) to your Jellyfin or Plex server.</li>
+    <li><strong>Plex (plex.tv):</strong> if you sign in with a Plex account, the app uses Plex's sign-in service to get an access token and to find your servers.
+      This is covered by <a href="https://www.plex.tv/about/privacy-legal/">Plex's privacy policy</a>.</li>
+    <li><strong>Sample video:</strong> the "Try a 3D sample" button streams a public-domain movie (Big Buck Bunny, by the Blender Foundation) from
+      <code>distribution.bbb3d.renderfarming.net</code>. Like any website, that server sees your IP address.</li>
+    <li><strong>Google Play:</strong> the VR Unlock purchase is handled entirely by Google Play. We don't see or store your payment details.
+      Google's handling of purchases is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  </ul>
+  <p>We don't sell, share or transfer your data to anyone else, and we don't use it for advertising.</p>
+
+  <h2>XR glasses</h2>
+  <p>To switch VITURE glasses between 2D and 3D and to read their head-tracking sensors, the app includes VITURE's software development kit (SDK),
+    which talks to the glasses over USB. Head-tracking data is used only on the phone to draw the picture and is not stored or sent anywhere by the app.
+    The VITURE SDK is third-party software. Any information it may exchange with VITURE is covered by
+    <a href="https://www.viture.com/privacy-policy">VITURE's privacy policy</a>.</p>
+  <p>On XREAL Air glasses, the app sends the glasses' own display-mode command over USB to switch between 2D and 3D. Nothing is read from the glasses except whether the command worked.</p>
+
+  <h2>2D-to-3D conversion</h2>
+  <p>When you turn on 2D-to-3D conversion, small snapshots of the video you're playing are analysed by a depth model that's built into the app and runs entirely on your phone.
+    The snapshots and depth maps stay in memory only, aren't saved, and are never uploaded.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Internet / network:</strong> to reach your media servers and network shares.</li>
+    <li><strong>Notifications and foreground service:</strong> to show playback controls and keep playing in the background.</li>
+    <li><strong>USB access:</strong> to connect to supported XR glasses, only when you allow it.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <p>You can sign out of Jellyfin or Plex, remove shares, clear the app's data in Android settings, or uninstall the app at any time.
+    Since we hold no data about you, there is nothing for us to delete on our side. If you have questions, email us.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13 and doesn't knowingly collect information from them.</p>
+
+  <h2>Security</h2>
+  <p>Connections to your servers use the address you enter. Use an <code>https://</code> address for servers reached over the internet so that your sign-in details are encrypted in transit.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:captiveeyedesigns@gmail.com">captiveeyedesigns@gmail.com</a></p>
+</main>
+<footer>
+  © 2026 CaptiveEyeDesigns · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a>
+</footer>
+</body>
+</html>
