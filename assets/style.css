@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --fg: #1b1d22; --muted: #5b6070; --bg: #ffffff; --card: #f4f5f8; --line: #e3e5ea; --accent: #0b7fa8; --accent2: #d93a52; }
+@media (prefers-color-scheme: dark) { :root { --fg: #e8eaf0; --muted: #a2a7b5; --bg: #0e1016; --card: #171a23; --line: #262a35; --accent: #4cc3ea; --accent2: #ff6b7f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header.site { max-width: 760px; margin: 0 auto; padding: 18px 20px 0; display: flex; align-items: center; gap: 12px; }
+header.site img { width: 36px; height: 36px; border-radius: 9px; }
+header.site a.brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+header.site nav { margin-left: auto; display: flex; gap: 16px; font-size: 15px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 8px 0 4px; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+h3 { font-size: 1rem; margin: 20px 0 4px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+ul { padding-left: 1.2em; } li { margin: 4px 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 16px 0; }
+.hero { display: flex; gap: 24px; align-items: center; margin: 16px 0 8px; }
+.hero img { width: 112px; height: 112px; border-radius: 26px; flex: none; }
+.hero p { margin: 4px 0 0; font-size: 1.1rem; color: var(--muted); }
+.banner { width: 100%; border-radius: 16px; margin: 20px 0; display: block; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .95rem; }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+footer { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
+code { font-size: .92em; }
+@media (max-width: 560px) { .hero { flex-direction: column; align-items: flex-start; } header.site nav { gap: 10px; font-size: 14px; } }
